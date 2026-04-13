@@ -1,6 +1,6 @@
 # scto — SurveyCTO / XLSForm Design Skill for Claude Code
 
-A Claude Code skill that turns natural-language survey design requests into production-ready SurveyCTO / XLSForm `.xlsx` files and inline sheet tables. Built for development economists, field researchers, and survey programmers.
+A Claude Code skill that turns natural-language survey design requests into production-ready SurveyCTO `.xlsx` files and inline sheet tables. Built for development economists, field researchers, and survey programmers.
 
 ---
 
