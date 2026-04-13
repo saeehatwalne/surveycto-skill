@@ -174,4 +174,4 @@ MIT
 
 ## Acknowledgements
 
-Built from analysis of production SurveyCTO forms used in development economics research, the official SurveyCTO documentation, and XLSForm specification. Modules follow LSMS / J-PAL / IPA best practices for household survey design.
+Built from analysis of production SurveyCTO forms used in development economics research, the official SurveyCTO documentation, and XLSForm specification. Modules follow J-PAL / IPA type practices for household survey design.
