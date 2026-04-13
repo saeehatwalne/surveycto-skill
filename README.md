@@ -33,7 +33,7 @@ The skill produces:
 
 ```bash
 # Clone into your Claude Code skills directory
-git clone https://github.com/yourusername/claude-scto-skill ~/.claude/skills/scto
+git clone https://github.com/saeehatwalne/claude-scto-skill ~/.claude/skills/scto
 ```
 
 Or manually copy the files:
